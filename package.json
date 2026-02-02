@@ -1,0 +1,16 @@
+{
+  "name": "masterclass-cypress-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "npm run cypress:open"
+  },
+  "devDependencies": {
+    "cypress": "^15.8.2"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.2.0"
+  }
+}
